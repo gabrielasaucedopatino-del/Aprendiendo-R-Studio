@@ -1,0 +1,13 @@
+\documentclass{article}
+
+\begin{document}
+\SweaveOpts{concordance=TRUE}
+
+print("This file was created within RStudio")
+
+print("And now it lives on GitHub")
+
+
+
+
+\end{document}
